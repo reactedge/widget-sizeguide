@@ -1,7 +1,7 @@
 {
   "name": "widget-sizeguide",
   "private": true,
-  "version": "0.0.1",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "build:package": "node ../../packages/widget-build/shared-resources/widget-preset/packageWidget.mjs",
