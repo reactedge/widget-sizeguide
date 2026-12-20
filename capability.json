@@ -1,7 +1,22 @@
 {
   "id": "sizeguide",
   "widget": "sizeguide",
-  "description": "Displays product-specific size measurements with country size labels and unit conversion.",
+  "description": "Help shoppers compare international product sizes, convert measurements between centimetres and inches and follow product-specific measuring instructions.",
+  "useCases": [
+    "Allow shoppers to open and close the size guide without leaving the product page.",
+    "Display the product type and title using the title colour defined in the contract.",
+    "Display the size guide introduction when provided in the contract.",
+    "Allow integrators to define product-specific sizes and measurements through the contract.",
+    "Allow integrators to define equivalent size labels for each supported country.",
+    "Display the size guide for the default country defined in the contract.",
+    "Allow shoppers to select a country from those defined in the contract.",
+    "Update the displayed size equivalents according to the selected country.",
+    "Display measurements using the default unit defined in the contract.",
+    "Allow shoppers to switch between centimetres and inches and automatically convert the displayed measurements.",
+    "Display measurement instructions when provided in the contract.",
+    "Display an illustrative measurement diagram with its alternative text when provided in the contract.",
+    "Apply the accent colour defined in the contract to the relevant interactive controls."
+  ],
   "signals": {
     "consumes": [],
     "emits": []
