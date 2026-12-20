@@ -12,7 +12,9 @@ type Props = {
 export const SizeguideHeader = ({ config, countryCode, setCountryCode, unit, setUnit }: Props) => (
     <header className="sizeguide__header">
         <div>
-            <p className="sizeguide__product-type">{config.data.productType}</p>
+            <p className="sizeguide__product-type" style={{ color: config.settings.colour }}>
+                {config.data.productType}
+            </p>
             <h2
                 id="sizeguide-title"
                 className="sizeguide__title"
